@@ -1,0 +1,6 @@
+.venv
+*.pkl
+*.csv
+*.png
+*.zip
+*.docx
